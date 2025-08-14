@@ -1,0 +1,4 @@
+package com.exemplo.models
+
+// Este arquivo contém as classes de modelo que representam as entidades do banco de dados.
+// As classes devem ser criadas aqui conforme necessário.

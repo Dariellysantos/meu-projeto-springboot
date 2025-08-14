@@ -1,0 +1,8 @@
+package com.exemplo.repositories
+
+import org.springframework.data.jpa.repository.JpaRepository
+import com.exemplo.models.YourEntity
+
+interface YourEntityRepository : JpaRepository<YourEntity, Long> {
+    // Defina métodos de consulta personalizados aqui, se necessário
+}
